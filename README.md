@@ -319,3 +319,5 @@ Speaker at PISD seminars on energy efficiency, market strategy and cleaner produ
 Declined a fully-funded IE Business School MBA scholarship to build three businesses across the USA, Canada and Pakistan.
 
 *Every claim is verifiable under NDA. References available on request.*
+
+&copy; 2026 Umer Siddiqui. All rights reserved.
